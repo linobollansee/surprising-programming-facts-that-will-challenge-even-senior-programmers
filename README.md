@@ -22,7 +22,7 @@ A comprehensive collection of counterintuitive truths, historical oddities, and 
 
 ### JavaScript's Insane Type Coercion Goes Deeper Than You Think
 
-Most senior developers know that `[] + [] === ""` and `[] + {} === "[object Object]"`, but did you know that `(![] + [])[+[]] + (![] + [])[+!+[]] + ([![]] + [][[]])[+!+[] + [+[]]]` actually evaluates to "fun"? The entire JavaScript alphabet can be constructed using only six characters: `[]()!+`. This has led to esoteric programming challenges and obfuscation techniques.
+Most senior developers know that `[] + [] === ""` and `[] + {} === "[object Object]"`, but did you know that `(![] + [])[+[]] + ([] + [][[]])[+[]] + ([] + [][[]])[+!+[]]` actually evaluates to "fun"? The entire JavaScript alphabet can be constructed using only six characters: `[]()!+`. This has led to esoteric programming challenges and obfuscation techniques.
 
 ### Python's Integer Caching Has Limits You Didn't Expect
 
